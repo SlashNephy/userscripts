@@ -1752,10 +1752,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@geolonia/japanese-numeral@npm:1.1.0":
-  version: 1.1.0
-  resolution: "@geolonia/japanese-numeral@npm:1.1.0"
-  checksum: 10/cc5d03fce5272397a41b0beb4acc74f805ae2ee3a9ba6b685f4bbf9a76bed53cb566dd687c9ff91580bfec3830fdd4439282fae012971f067b5e2f4564bcd65c
+"@geolonia/japanese-numeral@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@geolonia/japanese-numeral@npm:1.1.1"
+  checksum: 10/28426ce45ff9ee2c1827b0bbcf3283a1c6203f6b624a5a206a60c5b68e4a4a3ac907d5a0cd6948869a05f8f94cf43bed34271603175e4b73122ff992718e4197
   languageName: node
   linkType: hard
 
@@ -9295,7 +9295,7 @@ __metadata:
     "@babel/core": "npm:7.29.7"
     "@babel/preset-env": "npm:7.29.7"
     "@babel/preset-typescript": "npm:7.29.7"
-    "@geolonia/japanese-numeral": "npm:1.1.0"
+    "@geolonia/japanese-numeral": "npm:1.1.1"
     "@rollup/plugin-babel": "npm:6.1.0"
     "@rollup/plugin-commonjs": "npm:29.0.3"
     "@rollup/plugin-node-resolve": "npm:16.0.3"
